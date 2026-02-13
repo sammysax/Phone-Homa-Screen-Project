@@ -1,0 +1,250 @@
+.wallpaper {
+    border: groove;
+    border-radius: 8px;
+    margin-left: 35%;
+    width: 400px; height: 800px;
+    position: relative;
+    /* background-image: url(./assets/download.jpeg.jpg); width: 410px; height: 800px; */
+}
+
+
+.time {
+    position: absolute;
+    top: 10%; left: 33%;
+    font-size: 60px;
+    font-family: Open Sans;
+    /* padding-top: 20%; */
+}
+
+.date {
+    position: absolute;
+    top: 20%; left: 41%;
+    font-family: Google Sans;
+    /* text-align: 50px;
+    padding-left: 40%;
+    font-size: 18px;
+    margin-top: 2px; */
+    /* margin-left: -160px; */
+}
+.weather {
+    position: absolute;
+    top: 23%; left: 39%;
+    font-family: Google Sans;
+}
+
+
+.tele {
+    text-align: center;
+    margin-top: -40%;
+    font-size: large;
+}
+
+.teleicon {
+    /* text-align: center; */
+    margin-bottom: 200px;
+    position: absolute;
+
+}
+
+.battery {
+    position: absolute;
+    top: 0.5%; right: 3%;
+    width: 20px;
+}
+
+/* .wifi2 {
+    margin-left: 80%;
+} */
+
+.network2 {
+    position: absolute;
+    top: 0.5%; right: 10%;
+    width: 20px;
+    
+}
+
+.network1 {
+    position: absolute;
+    top: 0.5%; right: 17%;
+    width: 20px;
+}
+
+.toptime {
+    position: absolute;
+    top: 0.5%; left: 3%;
+    width: 20px;
+    font-family: Open Sans;
+}
+
+.telegramtop {
+    position: absolute;
+    top: 0.6%; left: 13%;
+    width: 18px;
+}
+
+.recent {
+    position: absolute;
+    width: 20px;
+    bottom: 12px;
+    left: 20%;
+}
+
+.home {
+    position: absolute;
+    width: 20px;
+    bottom: 12px;
+    left: 50%;
+}
+
+.back {
+    position: absolute;
+    width: 20px;
+    bottom: 12px;
+    left: 80%;
+}
+
+.phonecall {
+    position: absolute;
+    width: 55px;
+    top: 85%;
+    left: 17%;
+}
+
+.sms {
+    position: absolute;
+    width: 55px;
+    top: 85%;
+    left: 35%;
+}
+
+.gallery {
+    position: absolute;
+    width: 55px;
+    top: 85%;
+    left: 53%;
+}
+
+.cam {
+    position: absolute;
+    width: 55px;
+    top: 85%;
+    left: 71%;
+}
+
+.dot {
+    position: absolute;
+    top: 78%;
+    left: 45%;
+    
+}
+
+.YT {
+    position: absolute;
+    width: 55px;
+    top: 60%;
+    left: 23%;
+}
+
+.YTname {
+    position: absolute;
+    font-size: small;
+    top: 67%;
+    left: 23%;
+}
+
+.telegram {
+    position: absolute;
+    width: 55px;
+    top: 60%;
+    left: 43%;
+}
+
+.telename {
+    position: absolute;
+    font-size: small;
+    top: 67%;
+    left: 43%;
+}
+
+.pin {
+    position: absolute;
+    width: 55px;
+    top: 60%;
+    left: 63%;
+}
+
+.pinname {
+    position: absolute;
+    font-size: small;
+    top: 67%;
+    left: 64%;
+}
+
+.messenger {
+    position: absolute;
+    width: 55px;
+    top: 48%;
+    left: 23%;
+}
+
+.mesname {
+    position: absolute;
+    font-size: small;
+    top: 55%;
+    left: 23%;
+}
+
+.FB {
+    position: absolute;
+    width: 55px;
+    top: 48%;
+    left: 43%;
+}
+
+.FBname {
+    position: absolute;
+    font-size: small;
+    top: 55%;
+    left: 43%;
+}
+
+.IG {
+    position: absolute;
+    width: 55px;
+    top: 48%;
+    left: 63%;
+}
+
+.IGname {
+    position: absolute;
+    top: 55%;
+    font-size: small;
+    left: 63%;
+}
+
+.google {
+    position: absolute;
+    width: 350px;
+    height: 50px;
+    background-color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 50px;
+    top: 72%;
+    left: 6%;
+}
+
+.googlepics {
+    position: absolute;
+    margin-left: 10px;
+}
+
+/* .camm {
+    width: 100px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+} */
+
